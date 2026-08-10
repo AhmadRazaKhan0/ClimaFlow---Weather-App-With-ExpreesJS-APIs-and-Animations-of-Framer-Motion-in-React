@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>ClimaFlow — Forecast</title>
+    <script>
+      (function () {
+        var stored = localStorage.getItem("weather-app:theme");
+        var theme = stored === "light" || stored === "dark"
+          ? stored
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div data-barba="wrapper">
+      <main data-barba="container" data-barba-namespace="forecast" id="root"></main>
+    </div>
+    <script type="module" src="/src/main-forecast.tsx"></script>
+  </body>
+</html>

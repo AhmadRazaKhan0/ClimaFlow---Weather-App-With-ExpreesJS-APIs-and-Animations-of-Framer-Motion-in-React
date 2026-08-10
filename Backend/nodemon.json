@@ -1,0 +1,5 @@
+{
+  "watch": ["server.mjs", "app.mjs", "src"],
+  "ext": "mjs,js,json",
+  "ignore": ["node_modules"]
+}

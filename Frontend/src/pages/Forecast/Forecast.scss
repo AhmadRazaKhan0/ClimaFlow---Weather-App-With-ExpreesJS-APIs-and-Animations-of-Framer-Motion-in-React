@@ -1,0 +1,69 @@
+@use "../../styles/variables" as *;
+
+.forecast-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  &__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.75rem, 3vw, 1.25rem);
+    padding-block: clamp(1rem, 4vw, 2.5rem);
+  }
+
+  &__status {
+    padding: clamp(0.75rem, 3vw, 1.25rem);
+    border-radius: $radius-md;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+
+    &--error {
+      border-color: rgba(255, 120, 120, 0.4);
+      color: #ffb3b3;
+    }
+  }
+}
+
+.forecast-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+  gap: clamp(0.5rem, 2vw, 0.9rem);
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 4px;
+    padding: clamp(0.6rem, 2.5vw, 1rem);
+    border-radius: $radius-md;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    min-width: 0;
+  }
+
+  &__time {
+    font-size: clamp(0.6rem, 1.6vw, 0.72rem);
+    color: var(--color-text-muted);
+  }
+
+  &__icon {
+    width: clamp(36px, 10vw, 52px);
+    height: clamp(36px, 10vw, 52px);
+  }
+
+  &__temp {
+    font-size: clamp(0.95rem, 2.4vw, 1.15rem);
+    font-weight: 700;
+  }
+
+  &__desc {
+    font-size: clamp(0.65rem, 1.6vw, 0.75rem);
+    color: var(--color-text-muted);
+    text-transform: capitalize;
+  }
+}

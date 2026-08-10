@@ -1,0 +1,48 @@
+// -----------------------------
+// Color palette (as provided):
+// https://coolors.co/palette/0b090a-161a1d-660708-a4161a-ba181b-e5383b-b1a7a6-d3d3d3-f5f3f4-ffffff
+// 0b090a  161a1d  660708  a4161a  ba181b  e5383b  b1a7a6  d3d3d3  f5f3f4  ffffff
+// -----------------------------
+
+:root,
+[data-theme="dark"] {
+  --color-bg-top: #0b090a;
+  --color-bg-bottom: #161a1d;
+  --color-surface: rgba(245, 243, 244, 0.06);
+  --color-surface-strong: rgba(245, 243, 244, 0.12);
+  --color-border: rgba(245, 243, 244, 0.14);
+  --color-text-primary: #f5f3f4;
+  --color-text-muted: #b1a7a6;
+  --color-accent: #e5383b;
+  --color-accent-strong: #ba181b;
+  --color-accent-deep: #660708;
+  --color-field-particle: #ba181b;
+  --color-nav-bg: rgba(11, 9, 10, 0.55);
+  --color-on-accent: #f5f3f4;
+
+  --scrollbar-track: rgba(245, 243, 244, 0.06);
+  --scrollbar-thumb: #660708;
+
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --color-bg-top: #f5f3f4;
+  --color-bg-bottom: #ffffff;
+  --color-surface: rgba(11, 9, 10, 0.04);
+  --color-surface-strong: rgba(11, 9, 10, 0.07);
+  --color-border: rgba(11, 9, 10, 0.12);
+  --color-text-primary: #161a1d;
+  --color-text-muted: #6b6362;
+  --color-accent: #ba181b;
+  --color-accent-strong: #a4161a;
+  --color-accent-deep: #660708;
+  --color-field-particle: #a4161a;
+  --color-nav-bg: rgba(255, 255, 255, 0.62);
+  --color-on-accent: #ffffff;
+
+  --scrollbar-track: rgba(11, 9, 10, 0.06);
+  --scrollbar-thumb: #a4161a;
+
+  color-scheme: light;
+}

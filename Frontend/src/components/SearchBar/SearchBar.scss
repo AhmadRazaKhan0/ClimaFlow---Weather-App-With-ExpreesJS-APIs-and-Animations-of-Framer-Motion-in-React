@@ -1,0 +1,38 @@
+@use "../../styles/variables" as *;
+
+.search-bar {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+  flex-wrap: wrap;
+
+  input {
+    flex: 1 1 140px;
+    min-width: 0;
+    padding: clamp(0.55rem, 2vw, 0.75rem) clamp(0.75rem, 3vw, 1rem);
+    border-radius: $radius-sm;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+    font-size: clamp(0.85rem, 2vw, 0.95rem);
+
+    &::placeholder {
+      color: var(--color-text-muted);
+    }
+
+    &:focus {
+      outline: 2px solid var(--color-accent-strong);
+      outline-offset: 2px;
+    }
+  }
+
+  button {
+    flex-shrink: 0;
+    padding: clamp(0.55rem, 2vw, 0.75rem) clamp(1rem, 4vw, 1.5rem);
+    border-radius: $radius-sm;
+    background: linear-gradient(135deg, var(--color-accent), var(--color-accent-strong));
+    color: var(--color-on-accent);
+    font-weight: 700;
+    font-size: clamp(0.85rem, 2vw, 0.95rem);
+  }
+}

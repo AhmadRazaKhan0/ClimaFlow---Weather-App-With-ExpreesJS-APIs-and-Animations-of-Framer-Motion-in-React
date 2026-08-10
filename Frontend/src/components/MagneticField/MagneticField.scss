@@ -1,0 +1,21 @@
+.magnetic-field {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+
+  &__particle {
+    position: absolute;
+    border-radius: 999px;
+    background: var(--color-field-particle);
+    opacity: 0.45;
+  }
+}
+
+// Keep the particle field subtle/off on touch devices — no pointer to react to.
+@media (pointer: coarse) {
+  .magnetic-field {
+    display: none;
+  }
+}

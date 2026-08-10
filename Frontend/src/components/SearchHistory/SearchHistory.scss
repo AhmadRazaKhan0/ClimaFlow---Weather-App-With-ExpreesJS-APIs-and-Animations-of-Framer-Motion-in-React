@@ -1,0 +1,55 @@
+@use "../../styles/variables" as *;
+
+.search-history {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__label {
+    font-size: clamp(0.65rem, 1.6vw, 0.75rem);
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  &__clear {
+    font-size: clamp(0.65rem, 1.6vw, 0.75rem);
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  &__list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    button {
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      color: var(--color-text-muted);
+      font-size: clamp(0.75rem, 2vw, 0.85rem);
+      transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+
+      &:hover {
+        color: var(--color-text-primary);
+        border-color: var(--color-accent);
+      }
+
+      &.is-active {
+        color: var(--color-on-accent);
+        background: linear-gradient(135deg, var(--color-accent), var(--color-accent-strong));
+        border-color: transparent;
+      }
+    }
+  }
+}

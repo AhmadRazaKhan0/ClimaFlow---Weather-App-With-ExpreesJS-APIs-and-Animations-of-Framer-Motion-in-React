@@ -1,0 +1,27 @@
+// Color tokens live in `_theme.scss` as CSS custom properties so the
+// dark/light mode toggle can switch them at runtime.
+
+$radius-sm: 10px;
+$radius-md: 16px;
+$radius-lg: 24px;
+
+$font-base: "Segoe UI", "Inter", system-ui, -apple-system, sans-serif;
+
+// -----------------------------
+// Breakpoints (mobile-first)
+// Extreme-narrow support down to ~120px as requested,
+// scaling up through standard mobile / tablet / desktop sizes.
+// -----------------------------
+$bp-xxs: 130px;   // extreme narrow / edge case width
+$bp-xs: 360px;    // small phones
+$bp-sm: 412px;    // common mobile viewport (e.g. 412 x 866)
+$bp-md: 600px;
+$bp-lg: 768px;    // tablets
+$bp-xl: 1024px;   // small desktops
+$bp-xxl: 1280px;  // large desktops
+
+@mixin bp($size) {
+  @media (min-width: $size) {
+    @content;
+  }
+}

@@ -1,0 +1,40 @@
+.parallax-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+
+  &__blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(70px);
+    opacity: 0.35;
+  }
+
+  &__blob--far {
+    width: clamp(220px, 40vw, 460px);
+    height: clamp(220px, 40vw, 460px);
+    top: -10%;
+    right: -10%;
+    background: var(--color-accent-deep);
+  }
+
+  &__blob--mid {
+    width: clamp(200px, 34vw, 380px);
+    height: clamp(200px, 34vw, 380px);
+    top: 35%;
+    left: -12%;
+    background: var(--color-accent-strong);
+    opacity: 0.28;
+  }
+
+  &__blob--near {
+    width: clamp(180px, 30vw, 320px);
+    height: clamp(180px, 30vw, 320px);
+    bottom: -8%;
+    right: 8%;
+    background: var(--color-accent);
+    opacity: 0.22;
+  }
+}

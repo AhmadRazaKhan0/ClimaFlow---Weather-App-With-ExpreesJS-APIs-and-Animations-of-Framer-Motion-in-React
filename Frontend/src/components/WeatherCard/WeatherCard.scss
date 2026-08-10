@@ -1,0 +1,75 @@
+@use "../../styles/variables" as *;
+
+.weather-card {
+  width: 100%;
+  border-radius: $radius-lg;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: clamp(1rem, 4vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.75rem, 3vw, 1.5rem);
+
+  &__top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  &__description {
+    text-transform: capitalize;
+  }
+
+  &__icon {
+    width: clamp(48px, 14vw, 84px);
+    height: clamp(48px, 14vw, 84px);
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
+  }
+
+  &__temp {
+    font-size: clamp(2.4rem, 12vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1;
+    display: flex;
+    align-items: flex-start;
+
+    span {
+      font-size: clamp(1rem, 4vw, 1.5rem);
+      margin-top: 4px;
+      margin-left: 4px;
+      color: var(--color-text-muted);
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(0.5rem, 2.5vw, 1rem);
+
+    @include bp($bp-lg) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  &__stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: clamp(0.6rem, 2vw, 0.9rem);
+    border-radius: $radius-sm;
+    background: var(--color-surface-strong);
+    min-width: 0;
+  }
+
+  &__stat-label {
+    font-size: clamp(0.65rem, 1.6vw, 0.75rem);
+    color: var(--color-text-muted);
+  }
+
+  &__stat-value {
+    font-size: clamp(0.9rem, 2.4vw, 1.1rem);
+    font-weight: 600;
+  }
+}

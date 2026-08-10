@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="ClimaFlow — a fast, animated weather app with a custom Express.js API." />
+    <title>ClimaFlow — Weather App</title>
+    <script>
+      (function () {
+        var stored = localStorage.getItem("weather-app:theme");
+        var theme = stored === "light" || stored === "dark"
+          ? stored
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div data-barba="wrapper">
+      <main data-barba="container" data-barba-namespace="home" id="root"></main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

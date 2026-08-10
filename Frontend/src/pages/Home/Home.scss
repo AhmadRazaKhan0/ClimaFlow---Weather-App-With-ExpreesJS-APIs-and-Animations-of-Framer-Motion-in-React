@@ -1,0 +1,28 @@
+@use "../../styles/variables" as *;
+
+.home-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  &__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.75rem, 3vw, 1.25rem);
+    padding-block: clamp(1rem, 4vw, 2.5rem);
+  }
+
+  &__status {
+    padding: clamp(0.75rem, 3vw, 1.25rem);
+    border-radius: $radius-md;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+
+    &--error {
+      border-color: rgba(255, 120, 120, 0.4);
+      color: #ffb3b3;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+.magnetic-cursor {
+  position: fixed;
+  z-index: 999;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--color-accent) 55%, transparent);
+  mix-blend-mode: difference;
+  will-change: transform, width, height;
+}
+
+// Custom cursor is a desktop-only enhancement.
+@media (pointer: coarse) {
+  .magnetic-cursor {
+    display: none;
+  }
+}
